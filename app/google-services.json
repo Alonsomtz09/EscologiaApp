@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303936792705",
+    "project_id": "appescologia",
+    "storage_bucket": "appescologia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303936792705:android:515f8102c5e852a95f8580",
+        "android_client_info": {
+          "package_name": "com.escologiaa.appescologia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtvvO_Mn-j20qUC-8Pktk3Hwapo3FPAFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
